@@ -79,7 +79,7 @@
 
   <header>
     <h1>Privacy Policy</h1>
-    <p class="sub">SweetTales AI &middot; Last updated 25 October 2026</p>
+    <p class="sub">SweetTales AI &middot; Last updated 7 December 2026</p>
   </header>
 
   <div class="lead">
@@ -87,8 +87,8 @@
     <p>It is written to be read, not to be survived. If anything here is unclear, write to us at <a class="contact" href="mailto:mimaapp@outlook.com">mimaapp@outlook.com</a>.</p>
   </div>
 
-  <h2>1. What stays on your phone, always</h2>
-  <p>The following never leaves your device:</p>
+  <h2>1. What stays on your phone</h2>
+  <p>The following stays on your device. There is one exception, which only applies if you choose it: the optional &ldquo;natural voice&rdquo;, described in section 2.</p>
   <ul>
     <li>Your children&rsquo;s names</li>
     <li>Their profiles: age, gender, the interests you saved</li>
@@ -97,10 +97,21 @@
   </ul>
   <p>They are stored in the app&rsquo;s own database on the phone. We have no copy, no backup and no way to read them. Uninstalling the app deletes all of it.</p>
 
-  <h2>2. Your child&rsquo;s name is never sent</h2>
+  <h2>2. Your child&rsquo;s name is not sent &mdash; with one exception you choose</h2>
   <p>This is the part that matters most, so here is exactly how it works.</p>
   <p>When you ask for a story, the app builds the request on your phone and replaces every real name with a stand-in name before anything is sent. The story is written around the stand-in. When it comes back, your phone puts the real names in again.</p>
   <p>The result is that our server, and the AI that writes the story, only ever see an invented name. If a name you typed in a free-text field somehow survived this replacement, the app refuses to send the request at all.</p>
+
+  <h3>The one exception: the optional natural voice</h3>
+  <p>The app can read a story with a more lifelike voice, called the &ldquo;natural voice&rdquo;. This voice is created by Google, not on your phone. To create it, the full text of that story is sent to Google <strong>with the real names in it</strong>, because the voice has to pronounce them.</p>
+  <p>This happens only if you choose the natural voice and accept the notice the app shows you the first time. Nothing is sent for this purpose before that. You can withdraw your permission at any time in Settings &rsaquo; Privacy; from then on, no story is sent to create a voice.</p>
+  <p>What you should know before accepting:</p>
+  <ul>
+    <li>The text goes through our server only to be passed on to Google. We do not store it, log it or copy it.</li>
+    <li>Google provides this service under terms that allow it to use the text it receives and the audio it creates to improve its products, and people working for Google may read them.</li>
+    <li>The audio is saved on your phone only. We keep no copy.</li>
+  </ul>
+  <p>If you never choose the natural voice, none of this applies and the names never leave your phone. The other way of listening, with the voice of your phone, does not send anything.</p>
 
   <h2>3. What is sent when you create a story</h2>
   <ul>
@@ -120,6 +131,7 @@
 
   <h2>5. Who else sees the request</h2>
   <p>To write a story, the text of the request is sent to an AI model. Depending on availability, this is Google (Gemini API) or OpenRouter, which routes the request to the same model. They receive the request as described in section 3 &mdash; that is, with stand-in names &mdash; and handle it under their own terms.</p>
+  <p>If you use the optional natural voice (section 2), Google (Gemini API) also receives the text of that story, with the real names, in order to create the audio.</p>
   <p>Our backend runs on Cloudflare, which processes the request in order to deliver it, as any web host does.</p>
 
   <h2>6. Advertising</h2>
@@ -151,7 +163,8 @@
   <p>Counters, and little else:</p>
   <ul>
     <li>How many stories were created each day, and how many failed</li>
-    <li>For each device identifier: how many separate days it has been used, its sparks balance, and which stories had their narration unlocked with sparks (an internal story number, not its text)</li>
+    <li>For each device identifier: how many separate days it has been used, its sparks balance, and which stories had their narration or natural voice unlocked with sparks (an internal story number, not its text)</li>
+    <li>How many natural voices were created each day &mdash; a number, with no text and no audio</li>
     <li>A record of each rewarded video credited, deleted after two days</li>
     <li>Request counts by IP address, stored only as the fingerprint described in section 4, deleted after two days</li>
   </ul>
